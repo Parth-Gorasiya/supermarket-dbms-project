@@ -62,7 +62,7 @@ We included several example queries that answer real business questions:
 
 ## Team
 
-This project was built as a team assignment for our DBMS course. Our team name is **Team Water**.
+This project was built as a team assignment for our DBMS course.
 
 ## Notes
 
